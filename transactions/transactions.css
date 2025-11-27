@@ -1,0 +1,48 @@
+body {
+    grid-template-columns: 17rem auto;
+}
+
+.transactionstable {
+    height: fit-content;
+    margin-top: 6rem;
+}
+
+.transactionstable {
+    text-align: left;
+    padding: 0.8rem;
+}
+
+.transactionstable td {
+    padding: 1rem;
+}
+
+.transactionstable tbody tr:nth-child(odd) {
+    background: var(--color-white);
+}   
+
+
+
+
+
+
+
+
+/*============================= MEDIA QUERIS  (tablets)=============================*/
+@media screen and (max-width: 1024px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/*============================= MEDIA QUERIS  (phones)=============================*/
+@media screen and (max-width: 1024px) {
+    .transactionstable thead tr, .transactionstable tbody tr {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .transactionstable tbody tr:nth-child(even) {
+        border-left: 2px solid var(--color-white);
+    }
+}

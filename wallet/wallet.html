@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Folion Investment - Wallet</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="../img/BTC.png" rel="stylesheet">
+</head>
+<body>
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="logo-box">
+        <span class="logo-square">F</span>
+        <span class="logo-text">olion</span>
+      </div>
+      <div class="search-wrapper">
+        <input type="text" placeholder="Search" />
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button class="icon-btn" aria-label="Dark mode">
+        🌙
+      </button>
+      <div class="avatar">
+        <span>FI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="menu">
+        <a href="#" class="menu-item active">
+          <span class="menu-icon">▢</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">⇄</span>
+          <span>Exchange</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">💼</span>
+          <span>Wallet</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">↻</span>
+          <span>Transactions</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">📊</span>
+          <span>Analytics</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">✉️</span>
+          <span>Messages</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">❓</span>
+          <span>Help Center</span>
+        </a>
+        <a href="#" class="menu-item">
+          <span class="menu-icon">⚙️</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+      <!-- BALANCE + ACTION -->
+      <section class="wallet-header">
+        <p class="wallet-subtitle">Total Balance visibility</p>
+        <h1 class="wallet-balance">$1,582,953.18</h1>
+
+        <div class="wallet-actions">
+          <div class="action">
+            <button class="action-btn">➜</button>
+            <span>Send</span>
+          </div>
+          <div class="action">
+            <button class="action-btn rotate">↩</button>
+            <span>Receive</span>
+          </div>
+          <div class="action">
+            <button class="action-btn">＋</button>
+            <span>Buy</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- COIN LISTS -->
+      <section class="wallet-lists">
+        <!-- LEFT COLUMN -->
+        <div class="wallet-column">
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon btc">₿</div>
+              <div>
+                <div class="asset-name">Bitcoin</div>
+                <div class="asset-price">$55,000</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 BTC</span>
+              <span class="asset-total">$55,000</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon ltc">Ł</div>
+              <div>
+                <div class="asset-name">Litecoin</div>
+                <div class="asset-price">$742</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change positive">+3.21%</span>
+              <span class="asset-amount">1 LTN</span>
+              <span class="asset-total">$553</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon btc">₿</div>
+              <div>
+                <div class="asset-name">Bitcoin</div>
+                <div class="asset-price">$55,000</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 BTC</span>
+              <span class="asset-total">$55,000</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon btc">₿</div>
+              <div>
+                <div class="asset-name">Bitcoin</div>
+                <div class="asset-price">$55,000</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 BTC</span>
+              <span class="asset-total">$55,000</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="wallet-column">
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon eth">◆</div>
+              <div>
+                <div class="asset-name">Ethereum</div>
+                <div class="asset-price">$16,294</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 ETH</span>
+              <span class="asset-total">$5,840</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon doge">Ð</div>
+              <div>
+                <div class="asset-name">Dogecoin</div>
+                <div class="asset-price">$1,663</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 DC</span>
+              <span class="asset-total">$162</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon btc">₿</div>
+              <div>
+                <div class="asset-name">Bitcoin</div>
+                <div class="asset-price">$55,000</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 BTC</span>
+              <span class="asset-total">$55,000</span>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div class="asset-left">
+              <div class="asset-icon btc">₿</div>
+              <div>
+                <div class="asset-name">Bitcoin</div>
+                <div class="asset-price">$55,000</div>
+              </div>
+            </div>
+            <div class="asset-right">
+              <span class="asset-change negative">-3.21%</span>
+              <span class="asset-amount">1 BTC</span>
+              <span class="asset-total">$55,000</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
